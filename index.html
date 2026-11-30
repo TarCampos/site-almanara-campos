@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Almanara &amp; Campos Advogados | Campinas/SP</title>
+<meta name="description" content="Almanara & Campos Advogados: escritório de advocacia fundado em 2012, no Cambuí, em Campinas/SP. Atuação consultiva e contenciosa para empresas e pessoas.">
+<link rel="canonical" href="https://almanaraecampos.com.br/">
+<link rel="icon" type="image/png" href="assets/icone.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Almanara & Campos Advogados">
+<meta property="og:description" content="Escritório de advocacia fundado em 2012, no Cambuí, em Campinas/SP. Atuação consultiva e contenciosa para empresas e pessoas.">
+<meta property="og:url" content="https://almanaraecampos.com.br/">
+<meta property="og:image" content="https://almanaraecampos.com.br/assets/logo-fundo-azul.png">
+<meta name="theme-color" content="#152234">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LegalService",
+  "name": "Almanara & Campos Advogados",
+  "url": "https://almanaraecampos.com.br/",
+  "logo": "https://almanaraecampos.com.br/assets/logo-fundo-branco.png",
+  "email": "contato@almanaraecampos.com.br",
+  "telephone": "+55 19 99353-8646",
+  "foundingDate": "2012-06-10",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Av. José de Souza Campos, 1815, salas 903/905, Cambuí",
+    "addressLocality": "Campinas",
+    "addressRegion": "SP",
+    "postalCode": "13025-320",
+    "addressCountry": "BR"
+  },
+  "areaServed": ["Campinas", "Região Metropolitana de Campinas", "São Paulo"]
+}
+</script>
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --navy:#152234; --navy-deep:#0e1826; --navy-soft:#1d2e45;
+  --gold:#815713; --gold-soft:#8B6A2B; --gold-light:#c8a563; --gold-pale:#e3cf9f;
+  --line:#DDD3C2; --beige:#F3EFE6; --paper:#fbfaf6; --ink:#18202c; --muted:#5d6572;
+  --serif:"Bodoni Moda","Bodoni MT",Didot,"Times New Roman",serif;
+  --sans:"Poppins","Segoe UI",system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);font-weight:300;color:var(--ink);background:var(--paper);line-height:1.75;font-size:16px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3,p{margin:0}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:16px;top:16px;background:#fff;color:var(--navy);padding:8px 14px;z-index:100}
+
+/* Rótulos e títulos */
+.label{display:inline-flex;align-items:center;gap:14px;font-size:11.5px;letter-spacing:.32em;text-transform:uppercase;font-weight:500;color:var(--gold)}
+.label::before{content:"";width:36px;height:1px;background:currentColor}
+.on-dark .label{color:var(--gold-light)}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(30px,4vw,48px);line-height:1.14;letter-spacing:-.01em;color:var(--navy);margin-top:18px;text-wrap:balance}
+h2 em{font-style:italic;color:var(--gold)}
+.on-dark h2{color:#fff}
+.on-dark h2 em{color:var(--gold-light)}
+
+/* Botões */
+.btn{display:inline-flex;align-items:center;gap:12px;text-decoration:none;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;padding:17px 30px;border:1px solid var(--gold-light);transition:background .3s var(--ease),color .3s var(--ease),border-color .3s var(--ease)}
+.btn .arr{transition:transform .3s var(--ease)}
+.btn:hover .arr{transform:translateX(5px)}
+.btn.solid{background:var(--gold-light);color:var(--navy-deep)}
+.btn.solid:hover{background:#fff;border-color:#fff}
+.btn.ghost{color:#fff;border-color:rgba(255,255,255,.35)}
+.btn.ghost:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+.btn.dark{background:var(--navy);color:#fff;border-color:var(--navy)}
+.btn.dark:hover{background:var(--gold);border-color:var(--gold)}
+
+/* Cabeçalho */
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .35s var(--ease),box-shadow .35s var(--ease)}
+header.solid{background:rgba(14,24,38,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(200,165,99,.22)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:84px;transition:height .35s var(--ease)}
+header.solid .bar{height:68px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:#fff}
+.brand svg{width:34px;height:40px;flex:none}
+.brand b{font-family:var(--serif);font-weight:500;font-size:18px;letter-spacing:.08em;white-space:nowrap;display:block;line-height:1.2}
+.brand small{display:block;font-size:9.5px;letter-spacing:.42em;color:var(--gold-light);font-weight:400}
+nav ul{display:flex;gap:clamp(18px,2.4vw,34px);list-style:none;margin:0;padding:0;align-items:center}
+nav a{white-space:nowrap;color:#dfe3ea;text-decoration:none;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:400;padding:8px 0;position:relative;transition:color .25s}
+nav a:not(.cta)::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;background:var(--gold-light);transition:right .3s var(--ease)}
+nav a:hover{color:#fff}
+nav a:hover::after,nav a:focus-visible::after{right:0}
+nav a.cta{border:1px solid var(--gold-light);padding:11px 22px;color:#fff;transition:.3s var(--ease)}
+nav a.cta:hover{background:var(--gold-light);color:var(--navy-deep)}
+.menu-btn{display:none;background:none;border:0;color:#fff;width:44px;height:44px;cursor:pointer;padding:10px}
+.menu-btn span{display:block;height:1px;background:#fff;margin:7px 0;transition:.3s var(--ease)}
+.menu-btn[aria-expanded=true] span:first-child{transform:translateY(4px) rotate(45deg)}
+.menu-btn[aria-expanded=true] span:last-child{transform:translateY(-4px) rotate(-45deg)}
+
+/* Abertura */
+.hero{position:relative;background:var(--navy-deep);color:#fff;overflow:hidden;isolation:isolate}
+.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 38%;z-index:-2;animation:zoom 14s var(--ease) both}
+@keyframes zoom{from{transform:scale(1.08)}to{transform:scale(1)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(14,24,38,.82) 0%,rgba(14,24,38,.28) 26%,rgba(14,24,38,.42) 48%,rgba(14,24,38,.9) 78%,var(--navy-deep) 100%),linear-gradient(90deg,rgba(14,24,38,.6) 0%,rgba(14,24,38,0) 62%)}
+.hero .wrap{display:flex;flex-direction:column;justify-content:flex-end;padding-top:200px;padding-bottom:84px;min-height:min(100vh,900px)}
+.hero .wrap>div{max-width:860px}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(38px,5.2vw,72px);line-height:1.06;letter-spacing:-.02em;margin:22px 0 24px;text-wrap:balance;text-shadow:0 2px 30px rgba(8,14,24,.55)}
+h1 em{font-style:italic;color:var(--gold-light)}
+.hero .lead{font-size:17.5px;color:#d5dae2;max-width:560px;margin-bottom:38px}
+.btns{display:flex;flex-wrap:wrap;gap:14px}
+.hero-photo{position:relative;justify-self:end;width:min(100%,580px);margin:0 22px 0 0}
+.hero-photo::before{content:"";position:absolute;inset:22px -22px -22px 22px;border:1px solid var(--gold-light);opacity:.55}
+.hero-photo img{position:relative;width:100%;aspect-ratio:5/4;object-fit:cover;object-position:50% 50%;box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
+.hero-photo figcaption{position:absolute;left:-28px;bottom:-30px;background:var(--gold-light);color:var(--navy-deep);padding:16px 22px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:500;line-height:1.5}
+.hero-photo figcaption b{display:block;font-family:var(--serif);font-size:30px;letter-spacing:0;font-weight:500;line-height:1}
+
+/* Faixa de dados */
+.facts{background:var(--navy-deep);color:#fff;border-top:1px solid rgba(255,255,255,.1)}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.fact{padding:34px 28px 36px;border-left:1px solid rgba(255,255,255,.1)}
+.fact:first-child{border-left:0;padding-left:0}
+.fact b{display:block;font-family:var(--serif);font-weight:400;font-size:34px;color:var(--gold-light);line-height:1.1;margin-bottom:8px}
+.fact span{font-size:13px;color:#aeb6c2;line-height:1.55;display:block}
+
+section{padding:120px 0}
+
+/* Escritório */
+.sobre .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:88px;align-items:center}
+.sobre figure{margin:0;position:relative}
+.sobre figure img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:52% 50%}
+.sobre figure::after{content:"";position:absolute;left:-22px;top:-22px;width:120px;height:120px;border-left:1px solid var(--gold-soft);border-top:1px solid var(--gold-soft)}
+.sobre .text p{color:#3b4350;margin-top:22px;max-width:560px}
+.sobre .text p.first{font-family:var(--serif);font-size:22px;line-height:1.5;color:var(--navy);margin-top:30px}
+.valores{list-style:none;padding:0;margin:42px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:0 36px;border-top:1px solid var(--line);max-width:560px}
+.valores li{padding:18px 0;border-bottom:1px solid var(--line);font-size:14px;font-weight:400;color:var(--navy);display:flex;gap:12px;align-items:baseline}
+.valores li::before{content:"";width:6px;height:6px;background:var(--gold-soft);transform:rotate(45deg) translateY(-2px);flex:none}
+
+/* Áreas */
+.areas{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.areas .head{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:end;margin-bottom:64px}
+.areas .head p{color:#b9c1cd;max-width:480px}
+.lista{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(255,255,255,.14);border-left:1px solid rgba(255,255,255,.14)}
+.area{position:relative;padding:38px 34px 42px;border-right:1px solid rgba(255,255,255,.14);border-bottom:1px solid rgba(255,255,255,.14);transition:background .4s var(--ease)}
+.area::before{content:"";position:absolute;left:0;top:0;height:2px;width:0;background:var(--gold-light);transition:width .5s var(--ease)}
+.area:hover{background:var(--navy-soft)}
+.area:hover::before{width:100%}
+.area .n{font-family:var(--serif);font-style:italic;font-size:15px;color:rgba(200,165,99,.7);position:absolute;right:30px;top:36px}
+.area .ic{width:38px;height:38px;display:block;margin-bottom:26px;color:var(--gold-light);fill:none;stroke:currentColor;stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round;transition:transform .5s var(--ease)}
+.area:hover .ic{transform:translateY(-4px)}
+.area .mais{display:inline-flex;gap:10px;margin-top:22px;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:500;color:var(--gold-light);text-decoration:none;border-bottom:1px solid rgba(200,165,99,.4);padding-bottom:4px;transition:border-color .3s}
+.area .mais span{transition:transform .3s var(--ease)}
+.area .mais:hover{border-color:var(--gold-light)}
+.area .mais:hover span{transform:translateX(5px)}
+.area .mais::after{content:"";position:absolute;inset:0}
+.secund{margin-top:40px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;padding:26px 0;border-top:1px solid rgba(255,255,255,.14);border-bottom:1px solid rgba(255,255,255,.14)}
+.secund>span{font-size:11.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-light);font-weight:500}
+.secund ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.secund li{font-size:13.5px;color:#d5dae2;border:1px solid rgba(255,255,255,.2);padding:8px 16px}
+.zap{position:fixed;right:22px;bottom:22px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.45);transition:transform .3s var(--ease)}
+.zap:hover{transform:scale(1.08)}
+.zap svg{width:30px;height:30px;fill:#fff}
+.area h3{font-family:var(--serif);font-weight:400;font-size:23px;line-height:1.25;margin-bottom:12px}
+.area p{font-size:14px;color:#aab3c0;line-height:1.7}
+.areas .nota{margin-top:44px;display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap}
+.areas .nota p{color:#b9c1cd;max-width:620px;font-size:15px}
+
+/* Sócios */
+.socios{background:var(--beige)}
+.socios .head{max-width:680px;margin-bottom:64px}
+.socios .head p{color:var(--muted);margin-top:20px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.socio{background:var(--paper);display:grid;grid-template-columns:1fr;box-shadow:0 30px 60px -40px rgba(21,34,52,.35)}
+.socio .ph{overflow:hidden;background:var(--navy)}
+.socio img{width:100%;aspect-ratio:5/6;object-fit:cover;object-position:50% 22%;transition:transform 1.2s var(--ease)}
+.socio:hover img{transform:scale(1.035)}
+.socio .info{padding:38px 40px 44px;border-top:3px solid var(--gold-soft)}
+.socio .cargo{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-weight:500}
+.socio h3{font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.2;color:var(--navy);margin:10px 0 4px}
+.socio .oab{font-size:13px;color:var(--muted);letter-spacing:.06em;margin-bottom:20px}
+.socio p.bio{color:#3b4350;font-size:15px}
+.socio ul{list-style:none;padding:0;margin:22px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.socio li{font-size:11.5px;letter-spacing:.08em;border:1px solid var(--line);padding:6px 12px;color:var(--navy);font-weight:400}
+
+/* Equipe */
+.equipe .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:88px;align-items:center}
+.equipe p{color:#3b4350;margin-top:22px;max-width:540px}
+.equipe figure{margin:0;position:relative}
+.equipe figure img{width:100%;aspect-ratio:5/4;object-fit:cover;object-position:50% 40%}
+.equipe figure::after{content:"";position:absolute;right:-22px;bottom:-22px;width:120px;height:120px;border-right:1px solid var(--gold-soft);border-bottom:1px solid var(--gold-soft)}
+.equipe .btn{margin-top:36px}
+.galeria{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:96px}
+.galeria img{width:100%;aspect-ratio:4/3;object-fit:cover}
+@media (max-width:680px){.galeria{grid-template-columns:1fr;margin-top:64px}}
+
+/* Artigos */
+.artigos{border-top:1px solid var(--line)}
+.artigos .head{display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap;margin-bottom:56px}
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.post{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold-soft);padding:34px 32px 30px;text-decoration:none;transition:box-shadow .3s var(--ease),transform .3s var(--ease)}
+.post:hover{box-shadow:0 26px 50px -34px rgba(21,34,52,.5);transform:translateY(-3px)}
+.post .tag{font-size:11px;letter-spacing:.28em;text-transform:uppercase;font-weight:500;color:var(--gold)}
+.post h3{font-family:var(--serif);font-weight:500;font-size:23px;line-height:1.28;color:var(--navy);margin:14px 0 12px}
+.post p{margin:0 0 22px;font-size:14.5px;color:var(--muted);line-height:1.7}
+.post .meta{margin-top:auto;font-size:12px;color:var(--muted);letter-spacing:.04em}
+@media (max-width:1000px){.posts{grid-template-columns:1fr 1fr}}
+@media (max-width:680px){.posts{grid-template-columns:1fr}}
+
+/* Espaço */
+.espaco{background:var(--beige);border-top:1px solid var(--line)}
+.espaco .head{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:end;margin-bottom:56px}
+.espaco .head p{color:var(--muted);max-width:480px}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.trio figure{margin:0;position:relative;overflow:hidden;background:var(--navy)}
+.trio img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform 1.2s var(--ease)}
+.trio figure:hover img{transform:scale(1.04)}
+.trio figcaption{position:absolute;left:0;bottom:0;background:var(--navy);color:#fff;font-size:11px;letter-spacing:.24em;text-transform:uppercase;font-weight:500;padding:12px 18px;border-top:2px solid var(--gold-light)}
+@media (max-width:1000px){.espaco .head{grid-template-columns:1fr;gap:24px}}
+@media (max-width:680px){.trio{grid-template-columns:1fr}}
+
+/* Contato */
+.contato{background:var(--navy-deep);color:#fff;padding-bottom:0}
+.contato .grid{display:grid;grid-template-columns:1fr 1fr;gap:88px;align-items:start;padding-bottom:110px}
+.contato .intro{color:#b9c1cd;margin:22px 0 38px;max-width:460px}
+.dados{list-style:none;margin:0;padding:0}
+.dados li{padding:26px 0;border-top:1px solid rgba(255,255,255,.14);display:grid;grid-template-columns:130px 1fr;gap:16px;align-items:baseline}
+.dados li:last-child{border-bottom:1px solid rgba(255,255,255,.14)}
+.dados span{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold-light);font-weight:500}
+.dados address,.dados div{font-style:normal;color:#fff;font-size:16px}
+.dados a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(200,165,99,.55);transition:border-color .25s}
+.dados a:hover{border-color:#fff}
+.mapa{display:block;width:100%;height:380px;border:0;filter:grayscale(1) contrast(1.05) brightness(.92)}
+
+footer{background:var(--navy-deep);color:#8f98a6;font-size:13px;padding:44px 0;border-top:1px solid rgba(255,255,255,.1)}
+footer .wrap{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap;align-items:center}
+footer strong{color:#fff;font-weight:500;font-family:var(--serif);font-size:17px;letter-spacing:.06em}
+footer .r{text-align:right}
+
+/* Entrada suave */
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+.js .rv.d1{transition-delay:.1s}.js .rv.d2{transition-delay:.2s}.js .rv.d3{transition-delay:.3s}
+
+@media (max-width:1000px){
+  .hero .wrap{padding-top:160px;padding-bottom:64px;min-height:min(100vh,760px)}
+  .sobre .grid,.equipe .grid,.contato .grid,.areas .head{grid-template-columns:1fr;gap:48px}
+  .sobre figure{max-width:440px;margin-left:22px}
+  .equipe figure{margin-right:22px}
+  .lista{grid-template-columns:1fr 1fr}
+  .facts .wrap{grid-template-columns:1fr 1fr}
+  .fact{border-left:0;padding-left:0;border-top:1px solid rgba(255,255,255,.1)}
+  .fact:nth-child(-n+2){border-top:0}
+  .duo{gap:32px}
+  section{padding:88px 0}
+  .menu-btn{display:block}
+  nav{position:absolute;top:100%;left:0;right:0;background:var(--navy-deep);border-top:1px solid rgba(255,255,255,.1);display:none}
+  nav.open{display:block}
+  header:has(nav.open){background:var(--navy-deep)}
+  nav ul{flex-direction:column;align-items:stretch;gap:0;padding:8px 32px 28px}
+  nav a{display:block;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+  nav a.cta{margin-top:18px;text-align:center}
+}
+@media (max-width:680px){
+  .hero .bg{height:58%;object-position:42% 30%}
+  .hero::before{background:linear-gradient(180deg,rgba(14,24,38,.8) 0%,rgba(14,24,38,.2) 16%,rgba(14,24,38,.25) 34%,var(--navy-deep) 56%,var(--navy-deep) 100%)}
+  .hero .wrap{padding-top:54vh;min-height:0}
+  .wrap{padding:0 20px}
+  .duo,.lista,.valores{grid-template-columns:1fr}
+  .brand b{font-size:15.5px}
+  .btn{width:100%;justify-content:center}
+  .hero-photo{margin-left:0;width:calc(100% - 26px)}
+  .hero-photo figcaption{left:0}
+  .dados li{grid-template-columns:1fr;gap:4px}
+  .socio .info{padding:30px 26px 34px}
+  .area{padding:30px 24px 34px}
+  footer .r{text-align:left}
+  nav ul{padding:8px 20px 28px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header id="cab">
+  <div class="wrap bar">
+    <a class="brand" href="#topo" aria-label="Almanara & Campos Advogados, início">
+      <svg viewBox="26 20 48 60" aria-hidden="true"><image href="assets/icone-transparente.png" x="0" y="0" width="100" height="100"/></svg>
+      <span><b>ALMANARA &amp; CAMPOS</b><small>ADVOGADOS</small></span>
+    </a>
+    <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+    <nav id="menu" aria-label="Principal">
+      <ul>
+        <li><a href="#escritorio">O escritório</a></li>
+        <li><a href="#areas">Áreas</a></li>
+        <li><a href="#socios">Sócios</a></li>
+        <li><a href="#equipe">Equipe</a></li>
+        <!--MENU:INICIO--><li><a href="blog/">Artigos</a></li><!--MENU:FIM-->
+        <li><a class="cta" href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+  <div class="hero on-dark" id="topo">
+    <img class="bg" src="assets/fotos/equipe-tv.jpg" alt="Equipe do Almanara & Campos Advogados reunida na sala de reunião, com a marca do escritório ao fundo" width="1280" height="853" fetchpriority="high">
+    <div class="wrap">
+      <div>
+        <span class="label rv">Advocacia em Campinas desde 2012</span>
+        <h1 class="rv d1">Direito aplicado ao dia a dia de <em>empresas</em> e <em>pessoas</em>.</h1>
+        <p class="lead rv d2">Atuação consultiva e contenciosa, com atendimento próximo e informação precisa em cada etapa do trabalho.</p>
+        <div class="btns rv d3">
+          <a class="btn solid" href="#contato">Fale com o escritório <span class="arr">&rarr;</span></a>
+          <a class="btn ghost" href="#areas">Áreas de atuação</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="facts">
+    <div class="wrap">
+      <div class="fact rv"><b>Desde 2012</b><span>Mais de uma década de atuação contínua</span></div>
+      <div class="fact rv d1"><b>Consultivo</b><span>Prevenção de conflitos, contratos e pareceres</span></div>
+      <div class="fact rv d2"><b>Contencioso</b><span>Processos judiciais e administrativos</span></div>
+      <div class="fact rv d3"><b>Campinas</b><span>Região Metropolitana e capital paulista</span></div>
+    </div>
+  </div>
+
+  <section class="sobre" id="escritorio">
+    <div class="wrap grid">
+      <figure class="rv">
+        <img src="assets/fotos/reuniao-acao.jpg" alt="Advogados do escritório durante uma reunião" loading="lazy" width="1280" height="853">
+      </figure>
+      <div class="text">
+        <span class="label rv">O escritório</span>
+        <h2 class="rv d1">Uma advocacia organizada como <em>empresa</em>, a serviço de quem empreende.</h2>
+        <p class="first rv d1">Fundado em 10 de junho de 2012, o Almanara &amp; Campos nasceu com uma filosofia de trabalho voltada à satisfação dos clientes: serviço ágil, de qualidade e com precisão de informações.</p>
+        <p class="rv d2">Desde então, o escritório investe na qualificação técnica de seus integrantes, com treinamento contínuo, e em tecnologia, para dar agilidade e segurança à execução dos trabalhos.</p>
+        <p class="rv d2">Hoje atende empresas de diversos segmentos e pessoas físicas em Campinas, nas cidades da Região Metropolitana e na capital, de forma preventiva e em processos judiciais.</p>
+        <ul class="valores rv d3">
+          <li>Ética e integridade</li>
+          <li>Agilidade na resposta</li>
+          <li>Atendimento personalizado</li>
+          <li>Qualificação contínua</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="areas on-dark" id="areas">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <span class="label rv">Áreas de atuação</span>
+          <h2 class="rv d1">Assessoria jurídica <em>completa</em>, do preventivo ao contencioso.</h2>
+        </div>
+        <p class="rv d2">Os sócios e os advogados associados atuam de forma integrada nas áreas abaixo, tanto na orientação preventiva quanto na condução de processos.</p>
+      </div>
+      <div class="lista">
+        <article class="area rv"><span class="n">01</span><h3>Direito do Trabalho</h3><p>Trabalho preventivo, compliance e prevenção de passivos, defesas judiciais e acordos.</p><a class="mais" href="areas/direito-do-trabalho.html">Saiba mais <span>&rarr;</span></a></article>
+        <article class="area rv d1"><span class="n">02</span><h3>Direito Previdenciário</h3><p>Aposentadorias, pensões e benefícios, nas esferas administrativa e judicial.</p><a class="mais" href="areas/direito-previdenciario.html">Saiba mais <span>&rarr;</span></a></article>
+        <article class="area rv d2"><span class="n">03</span><h3>Direito Imobiliário</h3><p>Compra e venda, locação e despejo, condomínio, usucapião e regularização de imóveis.</p><a class="mais" href="areas/direito-imobiliario.html">Saiba mais <span>&rarr;</span></a></article>
+        <article class="area rv"><span class="n">04</span><h3>Direito à Saúde</h3><p>Planos de saúde, negativas de cobertura e reajustes, e responsabilidade médica e odontológica.</p><a class="mais" href="areas/direito-a-saude.html">Saiba mais <span>&rarr;</span></a></article>
+        <article class="area rv d1"><span class="n">05</span><h3>Direito Civil</h3><p>Contratos, responsabilidade civil, indenizações, cobranças, questões bancárias e locações.</p></article>
+        <article class="area rv d2"><span class="n">06</span><h3>Direito Empresarial</h3><p>Sociedades, contratos empresariais, títulos de crédito, recuperação judicial e falência, marcas e patentes.</p></article>
+        <article class="area rv"><span class="n">07</span><h3>Família e Sucessões</h3><p>Divórcio, alimentos, guarda, inventários, partilhas e testamentos.</p></article>
+        <article class="area rv d1"><span class="n">08</span><h3>Direito do Consumidor</h3><p>Relações de consumo, instituições financeiras, cobranças indevidas e prestadores de serviços.</p></article>
+        <article class="area rv d2"><span class="n">09</span><h3>Societário e Planejamento Sucessório</h3><p>Estruturação de empresas, holdings familiares, conservação e transmissão do patrimônio.</p></article>
+      </div>
+      <div class="secund rv">
+        <span>O escritório também atua em</span>
+        <ul><li>Direito Tributário</li><li>Direito Administrativo</li><li>Penal Empresarial</li><li>Direito Digital e LGPD</li></ul>
+      </div>
+      <div class="nota">
+        <p class="rv"><strong style="font-weight:500;color:#fff">Pareceres e contratos.</strong> O escritório também elabora pareceres e contratos em todas essas áreas, com fundamentação em doutrina e na jurisprudência dominante.</p>
+        <a class="btn solid rv d1" href="#contato">Consultar o escritório <span class="arr">&rarr;</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="socios" id="socios">
+    <div class="wrap">
+      <div class="head">
+        <span class="label rv">Os sócios</span>
+        <h2 class="rv d1">Quem fundou e <em>conduz</em> o escritório.</h2>
+      </div>
+      <div class="duo">
+        <article class="socio rv">
+          <div class="ph"><img src="assets/fotos/socia.jpg" alt="Angela Almanara da Silva" loading="lazy" width="853" height="1280"></div>
+          <div class="info">
+            <span class="cargo">Sócia fundadora</span>
+            <h3>Angela Almanara da Silva</h3>
+            <p class="oab">OAB/SP 258.047</p>
+            <p class="bio">Advogada desde 2006, especialista e pós-graduada em Direito e Processo do Trabalho, com formação complementar internacional em gestão de pessoas e meio ambiente. É professora universitária desde 2012.</p>
+            <ul><li>Direito do Trabalho</li><li>Processo do Trabalho</li><li>Docência</li></ul>
+          </div>
+        </article>
+        <article class="socio rv d1">
+          <div class="ph"><img src="assets/fotos/socio.jpg" alt="Tarciso Christ de Campos" loading="lazy" width="853" height="1280"></div>
+          <div class="info">
+            <span class="cargo">Sócio fundador</span>
+            <h3>Tarciso Christ de Campos</h3>
+            <p class="oab">OAB/SP 287.262</p>
+            <p class="bio">Advogado desde 2007, especializado em Direito Civil e Direito Empresarial e pós-graduado em Direito do Consumidor. Possui certificação em LGPD (Lei Geral de Proteção de Dados).</p>
+            <ul><li>Direito Civil</li><li>Direito Empresarial</li><li>Consumidor</li><li>LGPD</li></ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="equipe" id="equipe">
+    <div class="wrap grid">
+      <div>
+        <span class="label rv">Nossa equipe</span>
+        <h2 class="rv d1">Advogados associados em <em>diversas áreas</em> do Direito.</h2>
+        <p class="rv d2">Além dos sócios fundadores, o escritório conta com um grupo de advogados associados, cada um dedicado à sua área de especialidade e em constante atualização.</p>
+        <p class="rv d2">Os profissionais trabalham de forma colaborativa, o que permite tratar cada caso com a combinação de conhecimentos que ele exige e manter um atendimento próximo do cliente.</p>
+        <a class="btn dark rv d3" href="#contato">Agendar uma conversa <span class="arr">&rarr;</span></a>
+      </div>
+      <figure class="rv d1">
+        <img src="assets/fotos/equipe-mesa.jpg" alt="Equipe do Almanara & Campos Advogados na sala de reunião" loading="lazy" width="1280" height="853">
+      </figure>
+    </div>
+    <div class="wrap galeria">
+      <img class="rv" src="assets/fotos/conversa.jpg" alt="Advogados do escritório conversando à mesa" loading="lazy" width="1280" height="831">
+      <img class="rv d1" src="assets/fotos/trabalho.jpg" alt="Advogado trabalhando em sua sala" loading="lazy" width="1280" height="853">
+      <img class="rv d2" src="assets/fotos/equipe-pe.jpg" alt="Integrantes da equipe do escritório" loading="lazy" width="1536" height="1024">
+    </div>
+  </section>
+
+  <!--BLOG:INICIO-->
+  <section class="artigos" id="artigos">
+    <div class="wrap">
+      <div class="head">
+        <div><span class="label rv">Artigos</span><h2 class="rv d1">Conte&uacute;do <em>jur&iacute;dico</em> do escrit&oacute;rio.</h2></div>
+        <a class="btn dark rv d2" href="blog/">Ver todos os artigos <span class="arr">&rarr;</span></a>
+      </div>
+      <div class="posts">
+        <a class="post rv" href="blog/auxilio-acidente-quem-tem-direito-e-como-funciona.html"><span class="tag">Direito Previdenci&#225;rio</span><h3>Aux&#237;lio-acidente: quem tem direito e como funciona</h3><p>O aux&#237;lio-acidente &#233; pago pelo INSS a quem ficou com sequela permanente depois de um acidente e passou a ter mais dificuldade no trabalho. Pode ser recebido junto com o sal&#225;rio.</p><span class="meta">25 de novembro de 2026</span></a>
+      </div>
+    </div>
+  </section>
+  <!--BLOG:FIM-->
+  <section class="espaco" id="espaco">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <span class="label rv">Nosso espaço</span>
+          <h2 class="rv d1">Um ambiente pensado para <em>receber</em> bem.</h2>
+        </div>
+        <p class="rv d2">O escritório fica no Cambuí, na Avenida Norte-Sul, com recepção, sala de reunião e salas de trabalho preparadas para atender clientes com conforto e privacidade.</p>
+      </div>
+      <div class="trio">
+        <figure class="rv"><img src="assets/fotos/recepcao.jpg" alt="Recepção do escritório, com o letreiro Almanara & Campos Advogados na parede" loading="lazy" width="1222" height="1643"><figcaption>Recepção</figcaption></figure>
+        <figure class="rv d1"><img src="assets/fotos/reuniao.jpg" alt="Sala de reunião do escritório" loading="lazy" width="1298" height="1655"><figcaption>Sala de reunião</figcaption></figure>
+        <figure class="rv d2"><img src="assets/fotos/equipe.jpg" alt="Sala de trabalho da equipe" loading="lazy" width="1105" height="1594"><figcaption>Sala da equipe</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="contato on-dark" id="contato">
+    <div class="wrap grid">
+      <div>
+        <span class="label rv">Contato</span>
+        <h2 class="rv d1">Vamos conversar sobre o seu <em>caso</em>.</h2>
+        <p class="intro rv d2">Envie uma mensagem contando brevemente a sua situação. O atendimento presencial é feito com horário marcado.</p>
+        <div class="btns rv d3">
+          <a class="btn solid" href="mailto:contato@almanaraecampos.com.br?subject=Contato%20pelo%20site">Enviar e-mail <span class="arr">&rarr;</span></a>
+          <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Av.+Jos%C3%A9+de+Souza+Campos%2C+1815%2C+Cambu%C3%AD%2C+Campinas+-+SP" target="_blank" rel="noopener">Como chegar</a>
+        </div>
+      </div>
+      <ul class="dados rv d1">
+        <li><span>Endereço</span><address>Av. José de Souza Campos (Norte-Sul), 1815<br>Salas 903/905, Cambuí<br>Campinas/SP, CEP 13.025-320</address></li>
+        <li><span>E-mail</span><div><a href="mailto:contato@almanaraecampos.com.br">contato@almanaraecampos.com.br</a></div></li>
+        <li><span>Telefone</span><div><a href="tel:+5519993538646">(19) 99353-8646</a></div></li>
+        <li><span>WhatsApp</span><div><a href="https://wa.me/5519993538646" target="_blank" rel="noopener">Iniciar conversa</a></div></li>
+        <li><span>Atendimento</span><div>Com horário marcado</div></li>
+      </ul>
+    </div>
+    <iframe class="mapa" title="Mapa: Av. José de Souza Campos, 1815, Cambuí, Campinas" loading="lazy" referrerpolicy="no-referrer" src="https://www.google.com/maps?q=Av.+Jos%C3%A9+de+Souza+Campos%2C+1815%2C+Cambu%C3%AD%2C+Campinas+-+SP&z=16&output=embed"></iframe>
+  </section>
+</main>
+
+<a class="zap" href="https://wa.me/5519993538646" target="_blank" rel="noopener" aria-label="Falar com o escritório pelo WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35zM12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.23 8.23z"/></svg>
+</a>
+
+<footer>
+  <div class="wrap">
+    <p><strong>ALMANARA &amp; CAMPOS</strong><br>Angela Almanara da Silva, OAB/SP 258.047 · Tarciso Christ de Campos, OAB/SP 287.262</p>
+    <p class="r">&copy; <span id="ano">2026</span> Almanara &amp; Campos Advogados<br>Conteúdo de caráter informativo.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var cab=document.getElementById('cab'),b=document.querySelector('.menu-btn'),n=document.getElementById('menu');
+  function sc(){cab.classList.toggle('solid',window.scrollY>40)}
+  sc();window.addEventListener('scroll',sc,{passive:true});
+  b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+  n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');b.setAttribute('aria-expanded','false')}});
+  document.getElementById('ano').textContent=new Date().getFullYear();
+  var ic=[
+    '<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>',
+    '<path d="M23 12a11.05 11.05 0 0 0-22 0zm-5 7a3 3 0 0 1-6 0v-7"/>',
+    '<path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/>',
+    '<path d="M22 12h-4l-3 9L9 3l-3 9H2"/>',
+    '<path d="M12 3v18M7 21h10M5 7h14M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z"/>',
+    '<rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>',
+    '<path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>',
+    '<path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4zM3 6h18M16 10a4 4 0 0 1-8 0"/>',
+    '<path d="M12 2 2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>'
+  ];
+  document.querySelectorAll('.area').forEach(function(a,i){if(ic[i])a.insertAdjacentHTML('afterbegin','<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">'+ic[i]+'</svg>')});
+  var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
